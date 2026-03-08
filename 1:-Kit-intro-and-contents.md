@@ -3,7 +3,10 @@ Operational Technology (OT) and Industrial Control Systems (ICS) power the criti
 
 This PLC Trainer Kit gives you a safe, hands-on sandbox to experiment with real programmable logic controllers (PLCs), digital I/O, and industrial wiring—all without the risks of touching production systems. You'll learn how industrial devices communicate, process inputs, and control outputs in the real world.
 
-[Watch Episode 1 for a demo of the kit!](https://www.youtube.com/live/a5_kdfI3hPU?si=pSVASpcHnVvqubO_)
+[Watch Episode 1 for a video demo of the kit!](https://www.youtube.com/live/a5_kdfI3hPU?si=pSVASpcHnVvqubO_)
+
+<img src="https://images.squarespace-cdn.com/content/v1/694c006e29d3b800d6ac8e71/1772561421286-LMTYN81TUGEAGDIBK7TG/9E66C1A2-530B-47DE-8820-C0AF971BB8C9.jpeg?format=400w" width="400" alt="Completed kit profile" />
+<img src="https://images.squarespace-cdn.com/content/v1/694c006e29d3b800d6ac8e71/1772561418543-AWP3RRK3G4ER5J53YNP0/56652362-72A5-4195-8CD9-CAED20D6DCFD.jpeg?format=400w" width="400" alt="Completed kit front" />
 
 # What's Inside: Component Breakdown
 > [!NOTE]
@@ -85,7 +88,3 @@ Windows, Ubuntu, and VMware — Run your development environment
 Now that you know what makes this kit tick, it's time to start wiring! Head over to our [Wiring Diagrams](https://github.com/oniskin/PLC-Trainer-Kit/wiki/wiring-diagrams-page) section to follow step-by-step assembly instructions. Whether you're a complete beginner or an experienced technician, you'll be programming real industrial logic in no time.
 
 Let's get started! 🚀
-
-# Completed Kit
-<img src="https://images.squarespace-cdn.com/content/v1/694c006e29d3b800d6ac8e71/1772561421286-LMTYN81TUGEAGDIBK7TG/9E66C1A2-530B-47DE-8820-C0AF971BB8C9.jpeg?format=400w" width="400" alt="Completed kit profile" />
-<img src="https://images.squarespace-cdn.com/content/v1/694c006e29d3b800d6ac8e71/1772561418543-AWP3RRK3G4ER5J53YNP0/56652362-72A5-4195-8CD9-CAED20D6DCFD.jpeg?format=400w" width="400" alt="Completed kit front" />
