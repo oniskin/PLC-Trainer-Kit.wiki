@@ -3,7 +3,7 @@ Operational Technology (OT) and Industrial Control Systems (ICS) power the criti
 
 This PLC Trainer Kit gives you a safe, hands-on sandbox to experiment with real programmable logic controllers (PLCs), digital I/O, and industrial wiring—all without the risks of touching production systems. You'll learn how industrial devices communicate, process inputs, and control outputs in the real world.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/a5_kdfI3hPU?si=ZvdZFM0uvO0aYNiE" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+[Watch Episode 1 for a demo of the kit!](https://www.youtube.com/live/a5_kdfI3hPU?si=pSVASpcHnVvqubO_)
 
 # What's Inside: Component Breakdown
 > [!NOTE]
